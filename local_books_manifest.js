@@ -1,0 +1,2 @@
+window.LOCAL_BOOKS = [
+];
